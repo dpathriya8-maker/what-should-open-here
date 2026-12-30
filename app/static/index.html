@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>What should open here? South Delhi</title>
+<meta name="description" content="Pick a place in South Delhi and see which shop types look thin on the map, how sure the model is, and why.">
+<link rel="icon" href="/static/icon.svg" type="image/svg+xml">
+<link rel="preload" href="/static/vendor/anek.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/static/vendor/maplibre-gl.css">
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<a class="skip" href="#panel">Skip the map</a>
+<main>
+  <section class="map-side" aria-label="Map of South Delhi">
+    <div id="map"></div>
+    <p id="map-note" class="map-note" role="status">Drawing the map</p>
+    <div class="key" id="key" aria-label="Map key">
+      <span><i class="swatch solid"></i>Clear gap</span>
+      <span><i class="swatch hatch"></i>Weak hint</span>
+      <span><i class="swatch dots"></i>Too little mapped to judge</span>
+    </div>
+  </section>
+  <section class="panel" id="panel" tabindex="-1" aria-label="Results">
+    <header>
+      <h1>What should open here?</h1>
+      <form id="search" role="search" autocomplete="off">
+        <label for="q">Find a place in South Delhi</label>
+        <input id="q" type="search" placeholder="SDA, Saket, Green Park" role="combobox" aria-expanded="false" aria-controls="hits" aria-autocomplete="list">
+        <ul id="hits" role="listbox" hidden></ul>
+      </form>
+      <nav aria-label="Views" id="views">
+        <button data-view="place" aria-current="true">This place</button>
+        <button data-view="best">Best areas</button>
+        <button data-view="compare">Compare</button>
+        <button data-view="costs">Costs</button>
+        <button data-view="ask">Ask</button>
+      </nav>
+    </header>
+    <div id="view" aria-live="polite"></div>
+    <footer id="footer"></footer>
+  </section>
+</main>
+<noscript>This map needs JavaScript. Turn it on and reload the page.</noscript>
+<script type="module" src="/static/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,44 @@
+{
+ "fast_food": {
+  "spread": 2.791862253764467,
+  "range_holds": 0.9900505902192243,
+  "range_holds_busy": 0.872093023255814,
+  "busy_squares": 86
+ },
+ "cafe": {
+  "spread": 1.7435077713118206,
+  "range_holds": 0.9919055649241146,
+  "range_holds_busy": 0.8979591836734694,
+  "busy_squares": 49
+ },
+ "convenience": {
+  "spread": 1.2243736167838921,
+  "range_holds": 0.9935919055649242,
+  "range_holds_busy": 1.0,
+  "busy_squares": 34
+ },
+ "supermarket": {
+  "spread": 0.9633116941454344,
+  "range_holds": 0.9935919055649242,
+  "range_holds_busy": 1.0,
+  "busy_squares": 15
+ },
+ "pharmacy": {
+  "spread": 3.1690897522532575,
+  "range_holds": 0.9932546374367622,
+  "range_holds_busy": 0.9032258064516129,
+  "busy_squares": 31
+ },
+ "salon": {
+  "spread": 2.0144297498825834,
+  "range_holds": 0.9951096121416526,
+  "range_holds_busy": 0.95,
+  "busy_squares": 20
+ },
+ "bakery": {
+  "spread": 1.8003918647408264,
+  "range_holds": 0.9951096121416526,
+  "range_holds_busy": 1.0,
+  "busy_squares": 8
+ }
+}

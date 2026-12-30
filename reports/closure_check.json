@@ -1,0 +1,13 @@
+{
+ "source": "points_2019.json",
+ "shops": 2205,
+ "marked_closed": 2,
+ "compare": {
+  "from": "2019-10-19",
+  "to": "2019-11-06",
+  "old_shops": 151,
+  "still_on_map": 151,
+  "still_same_type": 151,
+  "missing": 0
+ }
+}

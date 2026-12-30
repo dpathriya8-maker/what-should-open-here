@@ -1,0 +1,32 @@
+{
+ "first_unfair_version": {
+  "squares": 148,
+  "model": 0.518,
+  "popularity_order": 0.635,
+  "difference_95": [
+   -0.16,
+   -0.072
+  ]
+ },
+ "hide_one_type": {
+  "cases": 275,
+  "model": 0.657,
+  "popularity_order": 0.617,
+  "difference_95": [
+   -0.014,
+   0.094
+  ]
+ },
+ "confidence": {
+  "Medium": {
+   "squares_x_types": 863,
+   "shops": 155,
+   "error_cut_vs_simple": 0.126
+  },
+  "Low": {
+   "squares_x_types": 5913,
+   "shops": 337,
+   "error_cut_vs_simple": 0.024
+  }
+ }
+}

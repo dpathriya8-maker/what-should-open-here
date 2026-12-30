@@ -1,0 +1,5 @@
+{"note": "SAMPLE. Written by hand to test the agent loop. Not output from a live AI model.",
+ "turns": [{"tool": "find_place", "args": {"name": "Saket"}},
+           {"tool": "gap_scores", "args": {"area": "FOUND"}},
+           {"tool": "area_facts", "args": {"area": "FOUND"}},
+           {"text": "The map gives a first hint for this square, not an answer. Confidence is limited because the shop map is old. Walk the lanes and count before you spend anything."}]}

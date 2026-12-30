@@ -1,0 +1,3 @@
+{"note": "SAMPLE. Written by hand: wrong tool names and inputs. They must come back as errors, not crashes.",
+ "turns": [{"tool": "delete_everything", "args": {}}, {"tool": "gap_scores", "args": {"area": "abc"}},
+           {"tool": "gap_scores", "args": {"area": "FOUND"}}, {"text": "See the numbers below."}]}

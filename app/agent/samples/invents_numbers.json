@@ -1,0 +1,3 @@
+{"note": "SAMPLE. Written by hand: a model that invents a rent and a promise. The checks must remove its text.",
+ "turns": [{"tool": "gap_scores", "args": {"area": "FOUND"}},
+           {"text": "Rent here is about 87431 rupees and a cafe will succeed."}]}

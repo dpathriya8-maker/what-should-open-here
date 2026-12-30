@@ -1,0 +1,10 @@
+data/
+models/
+.ipynb_checkpoints/
+__pycache__/
+.env
+.venv/
+.pytest_cache/
+traces/
+_backup_*/
+!app/data/

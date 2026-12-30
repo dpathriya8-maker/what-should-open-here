@@ -1,0 +1,2 @@
+{"note": "SAMPLE. Written by hand: a model that keeps calling tools. The step limit must stop it.",
+ "turns": [{"tool": "area_facts", "args": {"area": "FOUND"}}]}
