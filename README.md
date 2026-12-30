@@ -1,3 +1,5 @@
+![Map of South Delhi with shop gaps marked](docs/cover.png)
+
 # What Should Open Here?
 
 A map that shows which kinds of shop are missing in each part of South Delhi, for someone choosing where to open one.
