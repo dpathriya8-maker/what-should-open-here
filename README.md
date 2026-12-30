@@ -10,6 +10,10 @@ A map that shows which kinds of shop are missing in each part of South Delhi, fo
 
 ![A square in Lajpat Nagar with fewer cafes than usual on the map](docs/screenshots/desktop-place.png)
 
+## The project on one page
+
+<a href="docs/poster.png"><img src="docs/poster.png" width="480" alt="Poster: the problem, what I built and the result. The model beat simple guesses for 7 of 8 shop types"></a>
+
 ## The problem
 
 People often choose a shop location by walking around and guessing. The useful question is: compared with similar areas, what is this one missing?
